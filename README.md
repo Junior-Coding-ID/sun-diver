@@ -1,8 +1,8 @@
 # SUN-DIVER — PERIHELION BANK
 
-[![Live — make.fun](https://img.shields.io/badge/live-make.fun-2aff8f)](https://make.fun/bounty/best-arcade-game-20261201-2000)
-[![Rank — top 50](https://img.shields.io/badge/rank-top_50-ffd700)](https://make.fun/bounty/best-arcade-game-20261201-2000)
-[![Reward — $100](https://img.shields.io/badge/reward-%24100-ff8c1a)](https://make.fun/bounty/best-arcade-game-20261201-2000)
+[![make.fun · best-arcade-game-20261201-2000](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/Junior-Coding-ID/sun-diver/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/Junior-Coding-ID/sun-diver/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
 
 **12 ORBITS · 6 HAZARDS · GRAZE ×8**
 
